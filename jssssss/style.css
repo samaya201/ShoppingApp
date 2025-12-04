@@ -1,0 +1,163 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom right, #ece9e6, #ffffff);
+    background: url("https://img.buzzfeed.com/store-an-image-prod-us-east-1/aaffQfn2h.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* ---------------- HEADER ---------------- */
+header {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    position: fixed;
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+
+        h2 {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: #333;
+        }
+
+        .links {
+            ul {
+                display: flex;
+                gap: 30px;
+                list-style: none;
+
+                a {
+                    text-decoration: none;
+                    color: #333;
+                    font-weight: 500;
+                    transition: 0.3s;
+
+                    &:hover {
+                        color: #ff4b5c;
+                    }
+                }
+            }
+        }
+
+        .search {
+            display: flex;
+            align-items: center;
+            padding: 5px 12px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.8);
+            border: 1px solid #ccc;
+
+            input {
+                border: none;
+                background: transparent;
+                outline: none;
+                font-size: 14px;
+                width: 160px;
+            }
+        }
+
+        i {
+            font-size: 28px;
+            color: #ff4b5c;
+        }
+    }
+}
+
+/* --------------- MAIN + CARDS ---------------- */
+main {
+    padding: 50px 0;
+
+    .first-section {
+        .container {
+            width: 90%;
+            margin: auto;
+
+            .cards {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+                gap: 30px;
+                padding: 20px 0;
+            }
+
+            .card {
+                background: #ffffff;
+                border-radius: 15px;
+                padding: 20px;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+
+                &:hover {
+                    transform: translateY(-7px);
+                    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.15);
+                }
+
+                img {
+                    width: 170px;
+                    height: 170px;
+                    object-fit: contain;
+                    margin-bottom: 10px;
+                }
+
+                h3 {
+                    font-size: 18px;
+                    font-weight: 600;
+                    color: #333;
+                    margin-bottom: 8px;
+                }
+
+                p {
+                    font-size: 16px;
+                    color: #555;
+                    font-weight: 600;
+                    margin-bottom: 15px;
+                }
+
+                .buttons {
+                    display: flex;
+                    justify-content: center;
+                    gap: 15px;
+
+                    button {
+                        padding: 10px 14px;
+                        border: none;
+                        border-radius: 8px;
+                        color: white;
+                        cursor: pointer;
+                        font-weight: 500;
+                        transition: 0.3s;
+
+                        &:nth-child(1) {
+                            background: #4CAF50;
+
+                            &:hover {
+                                background: #3e8e41;
+                            }
+                        }
+
+                        &:nth-child(2) {
+                            background: #ff4b5c;
+
+                            &:hover {
+                                background: #d93c4c;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
